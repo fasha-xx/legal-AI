@@ -1,5 +1,80 @@
 [
   {
+    "id": "news_20261130_ddfed1e7",
+    "title": "贯彻习近平法治思想推动新时代法治宣传教育开创新局面",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/518801.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-11-30",
+    "fetchedAt": "2026-11-30T05:13:34.731Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261130_c9be986f",
+    "title": "牢固树立大抓基层的鲜明导向 着力夯实中国式现代化的基层基础",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/518651.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-11-30",
+    "fetchedAt": "2026-11-30T05:13:35.572Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261130_c4733630",
+    "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
+    "url": "https://www.gov.cn/yaowen/liebiao/202611/content_7087591.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-11-30",
+    "fetchedAt": "2026-11-30T05:13:37.139Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261130_9ff125a8",
+    "title": "习近平文化思想引领非物质文化遗产保护传承谱写新篇章",
+    "url": "https://www.gov.cn/yaowen/liebiao/202611/content_7087541.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-11-30",
+    "fetchedAt": "2026-11-30T05:13:37.457Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261130_391d4cfc",
+    "title": "习近平文化思想引领非物质文化遗产保护传承谱写新篇章",
+    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_f4fb8cdc88b7402794f78cb856196f88.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-11-30",
+    "fetchedAt": "2026-11-30T05:13:40.585Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
     "id": "news_20261129_c191f8d8",
     "title": "习近平主持亚太经合组织第三十三次领导人非正式会议并发表重要讲...",
     "url": "https://www.court.gov.cn/zixun/xiangqing/517901.html",
@@ -582,96 +657,6 @@
     "legalPoint": "",
     "tags": [
       "工信部"
-    ]
-  },
-  {
-    "id": "news_20261122_e66938da",
-    "title": "国家知识产权局关于核准内蒙古修齐生态农业有限公司等185家企业使用地理标志专用标志的公告（第702号）",
-    "url": "https://www.cnipa.gov.cn/art/2026/11/11/art_74_209070.html",
-    "source": "国家知识产权局",
-    "sourceType": "html-list",
-    "category": "知识产权",
-    "date": "2026-11-22",
-    "fetchedAt": "2026-11-22T04:07:17.438Z",
-    "summary": "国家知识产权局发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "国家知识产权局"
-    ]
-  },
-  {
-    "id": "news_20261122_952c491b",
-    "title": "习近平主持亚太经合组织第三十三次领导人非正式会议并发表重要讲话",
-    "url": "https://www.gov.cn/home/toutu/202611/content_7086679.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-11-22",
-    "fetchedAt": "2026-11-22T04:07:18.116Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261122_68620e2d",
-    "title": "学习贯彻党的二十届五中全会精神专栏",
-    "url": "https://www.gov.cn/zhuanti/ddesjwzqh/index.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-11-22",
-    "fetchedAt": "2026-11-22T04:07:18.827Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261122_f2052ed5",
-    "title": "习近平会见马来西亚总理安瓦尔",
-    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-11/20/c_1796918620383232.htm",
-    "source": "网信中国",
-    "sourceType": "html-list",
-    "category": "AI 与数据合规",
-    "date": "2026-11-22",
-    "fetchedAt": "2026-11-22T04:07:20.391Z",
-    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "网信中国"
-    ]
-  },
-  {
-    "id": "news_20261122_65d23acc",
-    "title": "习近平会见泰国总理阿努廷",
-    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-11/20/c_1796918620379214.htm",
-    "source": "网信中国",
-    "sourceType": "html-list",
-    "category": "AI 与数据合规",
-    "date": "2026-11-22",
-    "fetchedAt": "2026-11-22T04:07:20.650Z",
-    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "网信中国"
-    ]
-  },
-  {
-    "id": "news_20261122_93d43340",
-    "title": "《2026年世界互联网大会乌镇峰会》专题",
-    "url": "https://www.cac.gov.cn//www.cac.gov.cn/gzzt/ztzl/zt/wicinternet/A0920011317index_1.htm",
-    "source": "网信中国",
-    "sourceType": "html-list",
-    "category": "AI 与数据合规",
-    "date": "2026-11-22",
-    "fetchedAt": "2026-11-22T04:07:20.906Z",
-    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "网信中国"
     ]
   }
 ]
