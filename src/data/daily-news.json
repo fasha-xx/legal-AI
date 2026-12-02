@@ -1,5 +1,185 @@
 [
   {
+    "id": "news_20261202_30356b0f",
+    "title": "习近平复信“读懂中国之友”",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/519151.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-02",
+    "fetchedAt": "2026-12-02T19:15:22.398Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261202_326896c3",
+    "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/519111.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-02",
+    "fetchedAt": "2026-12-02T19:15:23.337Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261202_57feb8d3",
+    "title": "习近平和彭丽媛同金正恩夫妇茶叙",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/519161.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-02",
+    "fetchedAt": "2026-12-02T19:15:23.624Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261202_c539c2fb",
+    "title": "习近平和彭丽媛同金正恩夫妇茶叙",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087807.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-02",
+    "fetchedAt": "2026-12-02T19:15:26.531Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261202_39eb38dd",
+    "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087749.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-02",
+    "fetchedAt": "2026-12-02T19:15:26.824Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261202_cfd03a77",
+    "title": "习近平和彭丽媛同金正恩夫妇茶叙",
+    "url": "https://www.gov.cn/home/toutu/202612/content_7087829.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-02",
+    "fetchedAt": "2026-12-02T19:15:27.115Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261202_738c94fb",
+    "title": "习近平复信“读懂中国之友”",
+    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-12/02/c_1797970264172508.htm",
+    "source": "网信中国",
+    "sourceType": "html-list",
+    "category": "AI 与数据合规",
+    "date": "2026-12-02",
+    "fetchedAt": "2026-12-02T19:15:28.834Z",
+    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "网信中国"
+    ]
+  },
+  {
+    "id": "news_20261202_c1bb3962",
+    "title": "习近平和彭丽媛同金正恩夫妇茶叙",
+    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-12/02/c_1797970185517863.htm",
+    "source": "网信中国",
+    "sourceType": "html-list",
+    "category": "AI 与数据合规",
+    "date": "2026-12-02",
+    "fetchedAt": "2026-12-02T19:15:29.126Z",
+    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "网信中国"
+    ]
+  },
+  {
+    "id": "news_20261202_27587bab",
+    "title": "习近平和彭丽媛同金正恩夫妇茶叙",
+    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_b6083d3876764c0dbfeae4a982cba84f.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-02",
+    "fetchedAt": "2026-12-02T19:15:30.935Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
+    "id": "news_20261202_be7dd7d0",
+    "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_f87635d28b894b6a861989a105fa5025.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-02",
+    "fetchedAt": "2026-12-02T19:15:31.234Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
+    "id": "news_20261202_55c0b74d",
+    "title": "习近平和彭丽媛同金正恩夫妇茶叙",
+    "url": "http://www.miit.gov.cn/xwfb/szyw/art/2026/art_b6083d3876764c0dbfeae4a982cba84f.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-02",
+    "fetchedAt": "2026-12-02T19:15:31.525Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
+    "id": "news_20261202_7134d71a",
+    "title": "中国代表团在国际电联2026年全权代表大会期间举行招待会",
+    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_7850fd1ef79c420a9cecb70cb3fcf6b2.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-02",
+    "fetchedAt": "2026-12-02T19:15:31.820Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
     "id": "news_20261201_95713600",
     "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
     "url": "https://www.court.gov.cn/zixun/xiangqing/519031.html",
@@ -732,96 +912,6 @@
     "legalPoint": "",
     "tags": [
       "市场监管总局"
-    ]
-  },
-  {
-    "id": "news_20261124_5721ece7",
-    "title": "亚太经合组织深圳会议蕴含深刻启迪",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/518311.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-11-24",
-    "fetchedAt": "2026-11-24T07:39:21.627Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261124_f5192bc7",
-    "title": "习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/518321.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-11-24",
-    "fetchedAt": "2026-11-24T07:39:22.395Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261124_af1d1fc0",
-    "title": "习近平向“声援巴勒斯坦人民国际日”纪念大会致贺电",
-    "url": "https://www.gov.cn/yaowen/liebiao/202611/content_7087104.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-11-24",
-    "fetchedAt": "2026-11-24T07:39:27.003Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261124_963ee86f",
-    "title": "习近平向“声援巴勒斯坦人民国际日”纪念大会致贺电",
-    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-11/24/c_1797277538317599.htm",
-    "source": "网信中国",
-    "sourceType": "html-list",
-    "category": "AI 与数据合规",
-    "date": "2026-11-24",
-    "fetchedAt": "2026-11-24T07:39:29.531Z",
-    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "网信中国"
-    ]
-  },
-  {
-    "id": "news_20261124_1bb1cc4e",
-    "title": "《网络法治护航网络强国建设》专题",
-    "url": "https://www.cac.gov.cn//www.cac.gov.cn/gzzt/ztzl/zt/wlfz/A0920011114index_1.htm",
-    "source": "网信中国",
-    "sourceType": "html-list",
-    "category": "AI 与数据合规",
-    "date": "2026-11-24",
-    "fetchedAt": "2026-11-24T07:39:30.547Z",
-    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "网信中国"
-    ]
-  },
-  {
-    "id": "news_20261124_3db66239",
-    "title": "习近平向“声援巴勒斯坦人民国际日”纪念大会致贺电",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_83941fa2d9fa4a54b3058af16ee7ce43.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-11-24",
-    "fetchedAt": "2026-11-24T07:39:36.604Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
     ]
   }
 ]
