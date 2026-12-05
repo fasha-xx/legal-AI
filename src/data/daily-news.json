@@ -1,5 +1,80 @@
 [
   {
+    "id": "news_20261205_e117f8ba",
+    "title": "《二十大以来重要文献选编》中册出版发行",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/519381.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-05",
+    "fetchedAt": "2026-12-05T05:16:53.250Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261205_4cc80559",
+    "title": "《知识产权保护和运用“十五五”规划》",
+    "url": "https://www.cnipa.gov.cn/col/col3692/index.html",
+    "source": "国家知识产权局",
+    "sourceType": "html-list",
+    "category": "知识产权",
+    "date": "2026-12-05",
+    "fetchedAt": "2026-12-05T05:16:54.422Z",
+    "summary": "国家知识产权局发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "国家知识产权局"
+    ]
+  },
+  {
+    "id": "news_20261205_c9a6384e",
+    "title": "《网信系统学习宣传贯彻党的二十届五中全会精神》专题",
+    "url": "https://www.cac.gov.cn//www.cac.gov.cn/gzzt/ztzl/zt/esjwzqh/A0920011316index_1.htm",
+    "source": "网信中国",
+    "sourceType": "html-list",
+    "category": "AI 与数据合规",
+    "date": "2026-12-05",
+    "fetchedAt": "2026-12-05T05:16:57.278Z",
+    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "网信中国"
+    ]
+  },
+  {
+    "id": "news_20261205_0d5ea346",
+    "title": "学习贯彻党的二十届五中全会精神",
+    "url": "https://www.miit.gov.cn/ztzl/rdzt/xxgcddesjwzqhjs/index.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-05",
+    "fetchedAt": "2026-12-05T05:16:59.137Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
+    "id": "news_20261205_68c77052",
+    "title": "工业和信息化部组织召开汽车产业国际合作圆桌会",
+    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_c0de857d7adc4bb9a00894714ee2993f.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-05",
+    "fetchedAt": "2026-12-05T05:16:59.987Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
     "id": "news_20261204_a638c7d9",
     "title": "习近平总书记关切事丨锻造先进制造业“骨干”力量",
     "url": "https://www.court.gov.cn/zixun/xiangqing/519291.html",
@@ -777,66 +852,6 @@
     "legalPoint": "",
     "tags": [
       "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261127_bc23d592",
-    "title": "习近平对党内法规工作作出重要指示",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/518491.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-11-27",
-    "fetchedAt": "2026-11-27T05:53:57.393Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261127_40e6438b",
-    "title": "牢固树立大抓基层的鲜明导向 着力夯实中国式现代化的基层基础",
-    "url": "https://www.gov.cn/yaowen/liebiao/202611/content_7087406.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-11-27",
-    "fetchedAt": "2026-11-27T05:53:59.564Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261127_89bf44c3",
-    "title": "《习近平关于尊重和保障人权论述摘编》学术研讨会在泰国曼谷举行",
-    "url": "https://www.gov.cn/yaowen/liebiao/202611/content_7087421.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-11-27",
-    "fetchedAt": "2026-11-27T05:54:00.266Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261127_a38e4ddf",
-    "title": "牢固树立大抓基层的鲜明导向 着力夯实中国式现代化的基层基础",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_514bd9de0e6d4f99ac20017cf57aaac4.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-11-27",
-    "fetchedAt": "2026-11-27T05:54:02.808Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
     ]
   }
 ]
