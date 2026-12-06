@@ -1,5 +1,35 @@
 [
   {
+    "id": "news_20261206_84a1bb02",
+    "title": "学习手记丨维护宪法权威弘扬宪法精神",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/519451.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-06",
+    "fetchedAt": "2026-12-06T04:55:00.211Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261206_97349a6d",
+    "title": "习近平总书记同文艺工作者的故事",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088027.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-06",
+    "fetchedAt": "2026-12-06T04:55:01.732Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
     "id": "news_20261205_e117f8ba",
     "title": "《二十大以来重要文献选编》中册出版发行",
     "url": "https://www.court.gov.cn/zixun/xiangqing/519381.html",
@@ -803,51 +833,6 @@
     "category": "政策法规",
     "date": "2026-11-29",
     "fetchedAt": "2026-11-29T04:41:14.557Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261128_9e410c75",
-    "title": "习近平和彭丽媛为出席亚太经合组织第三十三次领导人非正式会议的...",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/517741.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-11-28",
-    "fetchedAt": "2026-11-28T05:33:57.893Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261128_693938db",
-    "title": "习近平出席亚太经合组织工商领导人峰会开幕式并发表主旨演讲",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/517691.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-11-28",
-    "fetchedAt": "2026-11-28T05:33:58.798Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261128_f7df753a",
-    "title": "《习近平的文化情缘》在斯里兰卡主流媒体播出",
-    "url": "https://www.gov.cn/yaowen/liebiao/202611/content_7087515.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-11-28",
-    "fetchedAt": "2026-11-28T05:33:59.958Z",
     "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
     "legalPoint": "",
     "tags": [
