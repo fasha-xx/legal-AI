@@ -1,5 +1,80 @@
 [
   {
+    "id": "news_20261211_930c8f81",
+    "title": "从中央经济工作会议看2027年经济工作如何发力",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/519991.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-11",
+    "fetchedAt": "2026-12-11T12:51:54.709Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261211_57feb8d3",
+    "title": "习近平和彭丽媛同金正恩夫妇茶叙",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/519161.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-11",
+    "fetchedAt": "2026-12-11T12:51:55.565Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261211_65062604",
+    "title": "习近平将赴美国出席二十国集团领导人峰会",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088430.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-11",
+    "fetchedAt": "2026-12-11T12:51:57.399Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261211_6db1e1db",
+    "title": "中央经济工作会议定调明年经济工作",
+    "url": "https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7088363.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-11",
+    "fetchedAt": "2026-12-11T12:51:57.663Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261211_f1d6c475",
+    "title": "习近平将赴美国出席二十国集团领导人峰会",
+    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-12/11/c_1798746349920240.htm",
+    "source": "网信中国",
+    "sourceType": "html-list",
+    "category": "AI 与数据合规",
+    "date": "2026-12-11",
+    "fetchedAt": "2026-12-11T12:51:59.406Z",
+    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "网信中国"
+    ]
+  },
+  {
     "id": "news_20261210_1f1b7473",
     "title": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》",
     "url": "https://www.court.gov.cn/zixun/xiangqing/519841.html",
@@ -747,21 +822,6 @@
     "legalPoint": "",
     "tags": [
       "市场监管总局"
-    ]
-  },
-  {
-    "id": "news_20261203_1bb1cc4e",
-    "title": "《网络法治护航网络强国建设》专题",
-    "url": "https://www.cac.gov.cn//www.cac.gov.cn/gzzt/ztzl/zt/wlfz/A0920011114index_1.htm",
-    "source": "网信中国",
-    "sourceType": "html-list",
-    "category": "AI 与数据合规",
-    "date": "2026-12-03",
-    "fetchedAt": "2026-12-03T22:54:01.393Z",
-    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "网信中国"
     ]
   }
 ]
