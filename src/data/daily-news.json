@@ -1,5 +1,80 @@
 [
   {
+    "id": "news_20261212_e8ed0be8",
+    "title": "习近平将赴美国出席二十国集团领导人峰会",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/520041.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-12",
+    "fetchedAt": "2026-12-12T13:00:18.641Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261212_1bb1cc4e",
+    "title": "《网络法治护航网络强国建设》专题",
+    "url": "https://www.cac.gov.cn//www.cac.gov.cn/gzzt/ztzl/zt/wlfz/A0920011114index_1.htm",
+    "source": "网信中国",
+    "sourceType": "html-list",
+    "category": "AI 与数据合规",
+    "date": "2026-12-12",
+    "fetchedAt": "2026-12-12T13:00:21.848Z",
+    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "网信中国"
+    ]
+  },
+  {
+    "id": "news_20261212_0dba1bb8",
+    "title": "习近平将赴美国出席二十国集团领导人峰会",
+    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_30e0d7af924e42fa93f4fa3fc2793956.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-12",
+    "fetchedAt": "2026-12-12T13:00:24.959Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
+    "id": "news_20261212_e1e2a2a3",
+    "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+    "url": "http://www.miit.gov.cn/xwfb/szyw/art/2026/art_ee4b8d0b62304116bc2f3e9e741be466.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-12",
+    "fetchedAt": "2026-12-12T13:00:25.959Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
+    "id": "news_20261212_7134d71a",
+    "title": "中国代表团在国际电联2026年全权代表大会期间举行招待会",
+    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_7850fd1ef79c420a9cecb70cb3fcf6b2.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-12",
+    "fetchedAt": "2026-12-12T13:00:26.326Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
     "id": "news_20261211_930c8f81",
     "title": "从中央经济工作会议看2027年经济工作如何发力",
     "url": "https://www.court.gov.cn/zixun/xiangqing/519991.html",
@@ -642,186 +717,6 @@
     "legalPoint": "",
     "tags": [
       "工信部"
-    ]
-  },
-  {
-    "id": "news_20261204_a638c7d9",
-    "title": "习近平总书记关切事丨锻造先进制造业“骨干”力量",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/519291.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-04",
-    "fetchedAt": "2026-12-04T12:06:30.170Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261204_9faad794",
-    "title": "知识产权强国建设纲要（2021－2035年）",
-    "url": "https://www.cnipa.gov.cn/col/col2741/index.html",
-    "source": "国家知识产权局",
-    "sourceType": "html-list",
-    "category": "知识产权",
-    "date": "2026-12-04",
-    "fetchedAt": "2026-12-04T12:06:32.105Z",
-    "summary": "国家知识产权局发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "国家知识产权局"
-    ]
-  },
-  {
-    "id": "news_20261204_26950eda",
-    "title": "国家知识产权强国建设工作部际联席会议第三次全体会议召开",
-    "url": "https://www.cnipa.gov.cn/art/2026/11/24/art_51_209355.html",
-    "source": "国家知识产权局",
-    "sourceType": "html-list",
-    "category": "知识产权",
-    "date": "2026-12-04",
-    "fetchedAt": "2026-12-04T12:06:33.185Z",
-    "summary": "国家知识产权局发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "国家知识产权局"
-    ]
-  },
-  {
-    "id": "news_20261204_1692b8a1",
-    "title": "第十五届中国国际专利技术与产品交易会开幕式暨第二十六届中国专利奖颁奖大会在无锡举办",
-    "url": "https://www.cnipa.gov.cn/art/2026/11/7/art_51_209001.html",
-    "source": "国家知识产权局",
-    "sourceType": "html-list",
-    "category": "知识产权",
-    "date": "2026-12-04",
-    "fetchedAt": "2026-12-04T12:06:33.467Z",
-    "summary": "国家知识产权局发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "国家知识产权局"
-    ]
-  },
-  {
-    "id": "news_20261204_1f34f1df",
-    "title": "《二十大以来重要文献选编》中册出版发行",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087933.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-04",
-    "fetchedAt": "2026-12-04T12:06:34.405Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261204_e46e31fd",
-    "title": "拟服务超2万家 人工智能赋能中小企业全国行启动",
-    "url": "https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7087892.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-04",
-    "fetchedAt": "2026-12-04T12:06:34.676Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261204_d4f967dc",
-    "title": "《二十大以来重要文献选编》中册出版发行",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_5b5d323055aa4a159a619f7383b7d88c.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-04",
-    "fetchedAt": "2026-12-04T12:06:39.842Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
-    ]
-  },
-  {
-    "id": "news_20261204_ef9f84f5",
-    "title": "缺陷产品 召回查询",
-    "url": "http://qxzh.samr.gov.cn/qxzh/qxxxcx/web.jsp",
-    "source": "市场监管总局",
-    "sourceType": "html-list",
-    "category": "企业合规",
-    "date": "2026-12-04",
-    "fetchedAt": "2026-12-04T12:06:41.530Z",
-    "summary": "市场监管总局发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "市场监管总局"
-    ]
-  },
-  {
-    "id": "news_20261204_2c3826d7",
-    "title": "缺陷线索 报告",
-    "url": "http://qxzh.samr.gov.cn/qxzh/qxxxbg/web.jsp?sour=samr",
-    "source": "市场监管总局",
-    "sourceType": "html-list",
-    "category": "企业合规",
-    "date": "2026-12-04",
-    "fetchedAt": "2026-12-04T12:06:42.386Z",
-    "summary": "市场监管总局发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "市场监管总局"
-    ]
-  },
-  {
-    "id": "news_20261204_ca2c3b5e",
-    "title": "国产（进口）保健食品注册管理信息系统",
-    "url": "https://zwfw.samr.gov.cn/guideDetail?id=22d18e7b4dc749fa9d1a52d172c2b3f8",
-    "source": "市场监管总局",
-    "sourceType": "html-list",
-    "category": "企业合规",
-    "date": "2026-12-04",
-    "fetchedAt": "2026-12-04T12:06:42.674Z",
-    "summary": "市场监管总局发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "市场监管总局"
-    ]
-  },
-  {
-    "id": "news_20261204_cea4f50a",
-    "title": "特殊医学用途配方食品注册申请系统",
-    "url": "https://zwfw.samr.gov.cn/guideDetail?id=22d18e7b4dc749fa9d1a52d172c2b2f8",
-    "source": "市场监管总局",
-    "sourceType": "html-list",
-    "category": "企业合规",
-    "date": "2026-12-04",
-    "fetchedAt": "2026-12-04T12:06:42.953Z",
-    "summary": "市场监管总局发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "市场监管总局"
-    ]
-  },
-  {
-    "id": "news_20261204_a33a7030",
-    "title": "婴幼儿配方乳粉产品配方注册申请系统",
-    "url": "https://zwfw.samr.gov.cn/guideDetail?id=22d18e7b4dc749fa9d1a52d172c2b1f8",
-    "source": "市场监管总局",
-    "sourceType": "html-list",
-    "category": "企业合规",
-    "date": "2026-12-04",
-    "fetchedAt": "2026-12-04T12:06:43.234Z",
-    "summary": "市场监管总局发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "市场监管总局"
     ]
   }
 ]
