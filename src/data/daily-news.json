@@ -1,5 +1,95 @@
 [
   {
+    "id": "news_20261217_7a68958c",
+    "title": "郭文奇到国家知识产权局调研机关党建工作",
+    "url": "https://www.cnipa.gov.cn/art/2026/11/19/art_51_209220.html",
+    "source": "国家知识产权局",
+    "sourceType": "html-list",
+    "category": "知识产权",
+    "date": "2026-12-17",
+    "fetchedAt": "2026-12-17T03:56:47.121Z",
+    "summary": "国家知识产权局发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "国家知识产权局"
+    ]
+  },
+  {
+    "id": "news_20261217_a8e1e967",
+    "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089193.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-17",
+    "fetchedAt": "2026-12-17T03:56:48.777Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261217_59a9e401",
+    "title": "习近平主席赴美国出席二十国集团领导人第二十一次峰会把脉世界经济、促进大国互动、共商全球治理、共谋发展合作",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089199.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-17",
+    "fetchedAt": "2026-12-17T03:56:49.833Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261217_c35eadad",
+    "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-12/16/c_1799183707653979.htm",
+    "source": "网信中国",
+    "sourceType": "html-list",
+    "category": "AI 与数据合规",
+    "date": "2026-12-17",
+    "fetchedAt": "2026-12-17T03:56:52.122Z",
+    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "网信中国"
+    ]
+  },
+  {
+    "id": "news_20261217_92f3519b",
+    "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_038b602aaa064a0089aea6afff9d7f62.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-17",
+    "fetchedAt": "2026-12-17T03:56:54.531Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
+    "id": "news_20261217_8ebec246",
+    "title": "习近平继续出席二十国集团领导人第二十一次峰会",
+    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_948ae4bcad4d40e9aa669e44b58ea23a.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-17",
+    "fetchedAt": "2026-12-17T03:56:55.567Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
     "id": "news_20261216_22e96236",
     "title": "习近平对高校思想政治工作作出重要指示",
     "url": "https://www.court.gov.cn/zixun/xiangqing/520451.html",
@@ -1328,171 +1418,6 @@
     "category": "政策法规",
     "date": "2026-12-10",
     "fetchedAt": "2026-12-10T12:06:59.112Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
-    ]
-  },
-  {
-    "id": "news_20261209_b7532cc2",
-    "title": "习近平会见波兰总理图斯克",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/519731.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-09",
-    "fetchedAt": "2026-12-09T08:38:40.929Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261209_56c8ef27",
-    "title": "习近平同冰岛总统托马斯多蒂尔就中冰建交55周年互致贺电",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/519701.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-09",
-    "fetchedAt": "2026-12-09T08:38:41.691Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261209_a62cf49b",
-    "title": "习近平会见波兰总理图斯克",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/519741.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-09",
-    "fetchedAt": "2026-12-09T08:38:41.989Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261209_2159e9f7",
-    "title": "习近平：坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088141.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-09",
-    "fetchedAt": "2026-12-09T08:38:44.933Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261209_10e5c345",
-    "title": "习近平出席中国文联十二大、中国作协十一大开幕式并发表重要讲话",
-    "url": "https://www.gov.cn/home/toutu/202612/content_7088193.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-09",
-    "fetchedAt": "2026-12-09T08:38:45.226Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261209_8ec593ee",
-    "title": "习近平会见波兰总理图斯克",
-    "url": "https://www.gov.cn/home/toutu/202612/content_7088190.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-09",
-    "fetchedAt": "2026-12-09T08:38:45.520Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261209_b026425c",
-    "title": "我国将出台超400项重点消费品国标",
-    "url": "https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7088207.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-09",
-    "fetchedAt": "2026-12-09T08:38:45.811Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261209_a401681f",
-    "title": "习近平会见波兰总理图斯克",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088158.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-09",
-    "fetchedAt": "2026-12-09T08:38:46.107Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261209_68ade206",
-    "title": "习近平：坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
-    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-12/08/c_1798489319408650.htm",
-    "source": "网信中国",
-    "sourceType": "html-list",
-    "category": "AI 与数据合规",
-    "date": "2026-12-09",
-    "fetchedAt": "2026-12-09T08:38:51.893Z",
-    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "网信中国"
-    ]
-  },
-  {
-    "id": "news_20261209_b3fdf43e",
-    "title": "习近平会见波兰总理图斯克",
-    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-12/08/c_1798486817941968.htm",
-    "source": "网信中国",
-    "sourceType": "html-list",
-    "category": "AI 与数据合规",
-    "date": "2026-12-09",
-    "fetchedAt": "2026-12-09T08:38:52.722Z",
-    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "网信中国"
-    ]
-  },
-  {
-    "id": "news_20261209_c4d394cc",
-    "title": "习近平：坚定文化自信 矢志创新创造 努力实干担当不断开创文艺事业繁荣发展新局面",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_432fd3bebca847d0bc3816d12f394434.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-09",
-    "fetchedAt": "2026-12-09T08:38:56.012Z",
     "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
     "legalPoint": "",
     "tags": [
