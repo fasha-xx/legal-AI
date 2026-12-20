@@ -1,5 +1,35 @@
 [
   {
+    "id": "news_20261220_9a56feb0",
+    "title": "习近平主席出席二十国集团领导人迈阿密峰会纪实",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/520661.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-20",
+    "fetchedAt": "2026-12-20T02:53:32.053Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261220_63a12dba",
+    "title": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/520611.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-20",
+    "fetchedAt": "2026-12-20T02:53:32.733Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
     "id": "news_20261219_f0c514a6",
     "title": "中央军委主席习近平签署命令 发布《军队卫生条例》",
     "url": "https://www.court.gov.cn/zixun/xiangqing/520641.html",
@@ -1332,81 +1362,6 @@
     "legalPoint": "",
     "tags": [
       "市场监管总局"
-    ]
-  },
-  {
-    "id": "news_20261212_e8ed0be8",
-    "title": "习近平将赴美国出席二十国集团领导人峰会",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/520041.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-12",
-    "fetchedAt": "2026-12-12T13:00:18.641Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261212_1bb1cc4e",
-    "title": "《网络法治护航网络强国建设》专题",
-    "url": "https://www.cac.gov.cn//www.cac.gov.cn/gzzt/ztzl/zt/wlfz/A0920011114index_1.htm",
-    "source": "网信中国",
-    "sourceType": "html-list",
-    "category": "AI 与数据合规",
-    "date": "2026-12-12",
-    "fetchedAt": "2026-12-12T13:00:21.848Z",
-    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "网信中国"
-    ]
-  },
-  {
-    "id": "news_20261212_0dba1bb8",
-    "title": "习近平将赴美国出席二十国集团领导人峰会",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_30e0d7af924e42fa93f4fa3fc2793956.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-12",
-    "fetchedAt": "2026-12-12T13:00:24.959Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
-    ]
-  },
-  {
-    "id": "news_20261212_e1e2a2a3",
-    "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
-    "url": "http://www.miit.gov.cn/xwfb/szyw/art/2026/art_ee4b8d0b62304116bc2f3e9e741be466.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-12",
-    "fetchedAt": "2026-12-12T13:00:25.959Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
-    ]
-  },
-  {
-    "id": "news_20261212_7134d71a",
-    "title": "中国代表团在国际电联2026年全权代表大会期间举行招待会",
-    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_7850fd1ef79c420a9cecb70cb3fcf6b2.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-12",
-    "fetchedAt": "2026-12-12T13:00:26.326Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
     ]
   }
 ]
