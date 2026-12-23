@@ -1,5 +1,50 @@
 [
   {
+    "id": "news_20261223_92ae9497",
+    "title": "从迈阿密之行看中国元首外交的格局与担当",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/520691.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-23",
+    "fetchedAt": "2026-12-23T04:04:11.856Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261223_4cc80559",
+    "title": "《知识产权保护和运用“十五五”规划》",
+    "url": "https://www.cnipa.gov.cn/col/col3692/index.html",
+    "source": "国家知识产权局",
+    "sourceType": "html-list",
+    "category": "知识产权",
+    "date": "2026-12-23",
+    "fetchedAt": "2026-12-23T04:04:12.862Z",
+    "summary": "国家知识产权局发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "国家知识产权局"
+    ]
+  },
+  {
+    "id": "news_20261223_e751b8e1",
+    "title": "中共中央政治局常务委员会召开会议 中共中央总书记习近平主持会议",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089495.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-23",
+    "fetchedAt": "2026-12-23T04:04:14.454Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
     "id": "news_20261222_fbaed732",
     "title": "习近平听取李家超述职报告",
     "url": "https://www.court.gov.cn/zixun/xiangqing/520821.html",
@@ -848,276 +893,6 @@
     "category": "政策法规",
     "date": "2026-12-16",
     "fetchedAt": "2026-12-16T10:37:38.521Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
-    ]
-  },
-  {
-    "id": "news_20261215_d7077372",
-    "title": "习近平总书记重要论述指引我国高校思政工作开创新局面",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/520321.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:41:54.614Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261215_28e1acd0",
-    "title": "《求是》杂志发表习近平总书记重要文章",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/520301.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:41:55.670Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261215_b968ee80",
-    "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/520241.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:41:55.953Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261215_7dd25b29",
-    "title": "习近平会见法国总统马克龙",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/520291.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:41:56.245Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261215_60154189",
-    "title": "习近平会见英国首相伯纳姆",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/520261.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:41:56.523Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261215_40ec6dc4",
-    "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088858.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:41:59.261Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261215_85f0ba3e",
-    "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088859.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:41:59.547Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261215_5a8c351a",
-    "title": "习近平会见法国总统马克龙",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088920.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:41:59.827Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261215_8bdef2d5",
-    "title": "会见英国首相伯纳姆",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088902.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:42:00.114Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261215_9eb7ee04",
-    "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
-    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-12/15/c_1799089988499242.htm",
-    "source": "网信中国",
-    "sourceType": "html-list",
-    "category": "AI 与数据合规",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:42:02.606Z",
-    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "网信中国"
-    ]
-  },
-  {
-    "id": "news_20261215_b0519e56",
-    "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）",
-    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-12/15/c_1799089988702122.htm",
-    "source": "网信中国",
-    "sourceType": "html-list",
-    "category": "AI 与数据合规",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:42:02.892Z",
-    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "网信中国"
-    ]
-  },
-  {
-    "id": "news_20261215_784c52d5",
-    "title": "习近平会见法国总统马克龙",
-    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-12/15/c_1799089997188816.htm",
-    "source": "网信中国",
-    "sourceType": "html-list",
-    "category": "AI 与数据合规",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:42:03.179Z",
-    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "网信中国"
-    ]
-  },
-  {
-    "id": "news_20261215_96f3bd9a",
-    "title": "习近平会见英国首相伯纳姆",
-    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-12/15/c_1799089997290947.htm",
-    "source": "网信中国",
-    "sourceType": "html-list",
-    "category": "AI 与数据合规",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:42:03.466Z",
-    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "网信中国"
-    ]
-  },
-  {
-    "id": "news_20261215_cd1df2f0",
-    "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_718507d83b5e4dceb7e741682cf6d32d.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:42:06.306Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
-    ]
-  },
-  {
-    "id": "news_20261215_8c846a47",
-    "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_0156085c6d39423e94576c17523f02ae.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:42:06.592Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
-    ]
-  },
-  {
-    "id": "news_20261215_6028f611",
-    "title": "习近平会见法国总统马克龙",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_99f38777881e434bb95629a7056d8915.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:42:06.880Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
-    ]
-  },
-  {
-    "id": "news_20261215_49000066",
-    "title": "会见英国首相伯纳姆",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_b41826f9aa924ac8aa4b661e812f2c10.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:42:07.165Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
-    ]
-  },
-  {
-    "id": "news_20261215_7279ab97",
-    "title": "会见德国总理默茨",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_35a2ce754a1d46da80d173fa6fc5bf99.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-15",
-    "fetchedAt": "2026-12-15T17:42:07.518Z",
     "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
     "legalPoint": "",
     "tags": [
