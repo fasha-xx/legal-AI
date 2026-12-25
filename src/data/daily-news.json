@@ -1,5 +1,215 @@
 [
   {
+    "id": "news_20261225_65a34016",
+    "title": "习近平出席美国总统特朗普举行的晚宴",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/520431.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-25",
+    "fetchedAt": "2026-12-25T03:54:31.426Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261225_9ce44269",
+    "title": "习近平对全国老干部工作作出重要指示",
+    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-12/23/c_1799787693316026.htm",
+    "source": "网信中国",
+    "sourceType": "html-list",
+    "category": "AI 与数据合规",
+    "date": "2026-12-25",
+    "fetchedAt": "2026-12-25T03:54:35.177Z",
+    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "网信中国"
+    ]
+  },
+  {
+    "id": "news_20261225_484e19b2",
+    "title": "习近平听取李家超述职报告",
+    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-12/21/c_1799610871323420.htm",
+    "source": "网信中国",
+    "sourceType": "html-list",
+    "category": "AI 与数据合规",
+    "date": "2026-12-25",
+    "fetchedAt": "2026-12-25T03:54:36.085Z",
+    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "网信中国"
+    ]
+  },
+  {
+    "id": "news_20261225_12bc8b14",
+    "title": "习近平听取岑浩辉述职报告",
+    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-12/21/c_1799610871357806.htm",
+    "source": "网信中国",
+    "sourceType": "html-list",
+    "category": "AI 与数据合规",
+    "date": "2026-12-25",
+    "fetchedAt": "2026-12-25T03:54:36.352Z",
+    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "网信中国"
+    ]
+  },
+  {
+    "id": "news_20261225_c9a6384e",
+    "title": "《网信系统学习宣传贯彻党的二十届五中全会精神》专题",
+    "url": "https://www.cac.gov.cn//www.cac.gov.cn/gzzt/ztzl/zt/esjwzqh/A0920011316index_1.htm",
+    "source": "网信中国",
+    "sourceType": "html-list",
+    "category": "AI 与数据合规",
+    "date": "2026-12-25",
+    "fetchedAt": "2026-12-25T03:54:36.628Z",
+    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "网信中国"
+    ]
+  },
+  {
+    "id": "news_20261225_7698b946",
+    "title": "习近平对全国老干部工作作出重要指示",
+    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_7ccd2dfa44c94f7d842201c48e6069bb.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-25",
+    "fetchedAt": "2026-12-25T03:54:38.499Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
+    "id": "news_20261225_9d2b8cf6",
+    "title": "习近平听取李家超述职报告",
+    "url": "http://www.miit.gov.cn/xwfb/szyw/art/2026/art_e336d3dadcea4a089a89b9bb6ffbf3b2.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-25",
+    "fetchedAt": "2026-12-25T03:54:38.777Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
+    "id": "news_20261225_0d5ea346",
+    "title": "学习贯彻党的二十届五中全会精神",
+    "url": "https://www.miit.gov.cn/ztzl/rdzt/xxgcddesjwzqhjs/index.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-25",
+    "fetchedAt": "2026-12-25T03:54:39.040Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
+    "id": "news_20261225_7134d71a",
+    "title": "中国代表团在国际电联2026年全权代表大会期间举行招待会",
+    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_7850fd1ef79c420a9cecb70cb3fcf6b2.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-25",
+    "fetchedAt": "2026-12-25T03:54:39.306Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
+    "id": "news_20261225_ef9f84f5",
+    "title": "缺陷产品 召回查询",
+    "url": "http://qxzh.samr.gov.cn/qxzh/qxxxcx/web.jsp",
+    "source": "市场监管总局",
+    "sourceType": "html-list",
+    "category": "企业合规",
+    "date": "2026-12-25",
+    "fetchedAt": "2026-12-25T03:54:41.792Z",
+    "summary": "市场监管总局发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "市场监管总局"
+    ]
+  },
+  {
+    "id": "news_20261225_2c3826d7",
+    "title": "缺陷线索 报告",
+    "url": "http://qxzh.samr.gov.cn/qxzh/qxxxbg/web.jsp?sour=samr",
+    "source": "市场监管总局",
+    "sourceType": "html-list",
+    "category": "企业合规",
+    "date": "2026-12-25",
+    "fetchedAt": "2026-12-25T03:54:42.061Z",
+    "summary": "市场监管总局发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "市场监管总局"
+    ]
+  },
+  {
+    "id": "news_20261225_ca2c3b5e",
+    "title": "国产（进口）保健食品注册管理信息系统",
+    "url": "https://zwfw.samr.gov.cn/guideDetail?id=22d18e7b4dc749fa9d1a52d172c2b3f8",
+    "source": "市场监管总局",
+    "sourceType": "html-list",
+    "category": "企业合规",
+    "date": "2026-12-25",
+    "fetchedAt": "2026-12-25T03:54:42.326Z",
+    "summary": "市场监管总局发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "市场监管总局"
+    ]
+  },
+  {
+    "id": "news_20261225_cea4f50a",
+    "title": "特殊医学用途配方食品注册申请系统",
+    "url": "https://zwfw.samr.gov.cn/guideDetail?id=22d18e7b4dc749fa9d1a52d172c2b2f8",
+    "source": "市场监管总局",
+    "sourceType": "html-list",
+    "category": "企业合规",
+    "date": "2026-12-25",
+    "fetchedAt": "2026-12-25T03:54:42.603Z",
+    "summary": "市场监管总局发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "市场监管总局"
+    ]
+  },
+  {
+    "id": "news_20261225_a33a7030",
+    "title": "婴幼儿配方乳粉产品配方注册申请系统",
+    "url": "https://zwfw.samr.gov.cn/guideDetail?id=22d18e7b4dc749fa9d1a52d172c2b1f8",
+    "source": "市场监管总局",
+    "sourceType": "html-list",
+    "category": "企业合规",
+    "date": "2026-12-25",
+    "fetchedAt": "2026-12-25T03:54:42.877Z",
+    "summary": "市场监管总局发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "市场监管总局"
+    ]
+  },
+  {
     "id": "news_20261224_46ac1e83",
     "title": "中共中央政治局常务委员会召开会议 习近平主持",
     "url": "https://www.court.gov.cn/zixun/xiangqing/520871.html",
@@ -537,96 +747,6 @@
     "legalPoint": "",
     "tags": [
       "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261217_7a68958c",
-    "title": "郭文奇到国家知识产权局调研机关党建工作",
-    "url": "https://www.cnipa.gov.cn/art/2026/11/19/art_51_209220.html",
-    "source": "国家知识产权局",
-    "sourceType": "html-list",
-    "category": "知识产权",
-    "date": "2026-12-17",
-    "fetchedAt": "2026-12-17T03:56:47.121Z",
-    "summary": "国家知识产权局发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "国家知识产权局"
-    ]
-  },
-  {
-    "id": "news_20261217_a8e1e967",
-    "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089193.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-17",
-    "fetchedAt": "2026-12-17T03:56:48.777Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261217_59a9e401",
-    "title": "习近平主席赴美国出席二十国集团领导人第二十一次峰会把脉世界经济、促进大国互动、共商全球治理、共谋发展合作",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089199.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-17",
-    "fetchedAt": "2026-12-17T03:56:49.833Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261217_c35eadad",
-    "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
-    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-12/16/c_1799183707653979.htm",
-    "source": "网信中国",
-    "sourceType": "html-list",
-    "category": "AI 与数据合规",
-    "date": "2026-12-17",
-    "fetchedAt": "2026-12-17T03:56:52.122Z",
-    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "网信中国"
-    ]
-  },
-  {
-    "id": "news_20261217_92f3519b",
-    "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_038b602aaa064a0089aea6afff9d7f62.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-17",
-    "fetchedAt": "2026-12-17T03:56:54.531Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
-    ]
-  },
-  {
-    "id": "news_20261217_8ebec246",
-    "title": "习近平继续出席二十国集团领导人第二十一次峰会",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_948ae4bcad4d40e9aa669e44b58ea23a.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-17",
-    "fetchedAt": "2026-12-17T03:56:55.567Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
     ]
   }
 ]
