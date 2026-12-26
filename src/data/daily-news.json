@@ -1,5 +1,110 @@
 [
   {
+    "id": "news_20261226_3ca75415",
+    "title": "习近平对全国老干部工作作出重要指示",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/520931.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-26",
+    "fetchedAt": "2026-12-26T03:52:41.799Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261226_c55290e3",
+    "title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/521101.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-26",
+    "fetchedAt": "2026-12-26T03:52:42.606Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261226_7a68958c",
+    "title": "郭文奇到国家知识产权局调研机关党建工作",
+    "url": "https://www.cnipa.gov.cn/art/2026/11/19/art_51_209220.html",
+    "source": "国家知识产权局",
+    "sourceType": "html-list",
+    "category": "知识产权",
+    "date": "2026-12-26",
+    "fetchedAt": "2026-12-26T03:52:44.534Z",
+    "summary": "国家知识产权局发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "国家知识产权局"
+    ]
+  },
+  {
+    "id": "news_20261226_0102cb79",
+    "title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089717.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-26",
+    "fetchedAt": "2026-12-26T03:52:45.009Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261226_73d9515a",
+    "title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
+    "url": "https://www.gov.cn/home/toutu/202612/content_7089747.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-26",
+    "fetchedAt": "2026-12-26T03:52:45.286Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261226_4f926415",
+    "title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
+    "url": "https://www.cac.gov.cn//www.cac.gov.cn/2026-12/25/c_1799963316660796.htm",
+    "source": "网信中国",
+    "sourceType": "html-list",
+    "category": "AI 与数据合规",
+    "date": "2026-12-26",
+    "fetchedAt": "2026-12-26T03:52:46.842Z",
+    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "网信中国"
+    ]
+  },
+  {
+    "id": "news_20261226_70a3e40a",
+    "title": "《深入学习贯彻习近平总书记在网络安全和信息化工作座谈会上的重要讲话精神》专题",
+    "url": "https://www.cac.gov.cn//www.cac.gov.cn/gzzt/ztzl/zt/tenth/A0920011307index_1.htm",
+    "source": "网信中国",
+    "sourceType": "html-list",
+    "category": "AI 与数据合规",
+    "date": "2026-12-26",
+    "fetchedAt": "2026-12-26T03:52:47.119Z",
+    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "网信中国"
+    ]
+  },
+  {
     "id": "news_20261225_65a34016",
     "title": "习近平出席美国总统特朗普举行的晚宴",
     "url": "https://www.court.gov.cn/zixun/xiangqing/520431.html",
@@ -702,51 +807,6 @@
     "legalPoint": "",
     "tags": [
       "工信部"
-    ]
-  },
-  {
-    "id": "news_20261218_ff1d049c",
-    "title": "习近平结束出席二十国集团领导人第二十一次峰会回到北京",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/520531.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-18",
-    "fetchedAt": "2026-12-18T03:16:00.784Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261218_1613d72a",
-    "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/520471.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-18",
-    "fetchedAt": "2026-12-18T03:16:01.866Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261218_352e8664",
-    "title": "习近平结束出席二十国集团领导人第二十一次峰会回到北京",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089235.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-18",
-    "fetchedAt": "2026-12-18T03:16:08.022Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
     ]
   }
 ]
