@@ -1,5 +1,65 @@
 [
   {
+    "id": "news_20261228_afa06622",
+    "title": "总书记的人民情怀 | “促进民营经济健康发展、高质量发展”",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089795.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-28",
+    "fetchedAt": "2026-12-28T03:56:37.094Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261228_a22df59e",
+    "title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
+    "url": "http://www.miit.gov.cn/xwfb/szyw/art/2026/art_d51bd580f65043c5a0c98d9bd4c67be0.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-28",
+    "fetchedAt": "2026-12-28T03:56:40.726Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
+    "id": "news_20261228_e29a4e47",
+    "title": "全国工业和信息化人才工作会议在京召开",
+    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_4a42f60902af42b9ba278234217424a4.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-28",
+    "fetchedAt": "2026-12-28T03:56:41.855Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
+    "id": "news_20261228_5dc18bc0",
+    "title": "中国候选人成功当选亚太电信组织秘书长",
+    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_63fda9a8c6bb43bbba310f23aab681df.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-28",
+    "fetchedAt": "2026-12-28T03:56:42.243Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
     "id": "news_20261227_cc20c00f",
     "title": "习近平主席促进中外人民友好事业谱新篇",
     "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089778.htm",
@@ -642,36 +702,6 @@
     "legalPoint": "",
     "tags": [
       "工信部"
-    ]
-  },
-  {
-    "id": "news_20261220_9a56feb0",
-    "title": "习近平主席出席二十国集团领导人迈阿密峰会纪实",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/520661.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-20",
-    "fetchedAt": "2026-12-20T02:53:32.053Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261220_63a12dba",
-    "title": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/520611.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-20",
-    "fetchedAt": "2026-12-20T02:53:32.733Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
     ]
   }
 ]
