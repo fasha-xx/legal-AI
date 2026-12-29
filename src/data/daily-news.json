@@ -1,5 +1,20 @@
 [
   {
+    "id": "news_20261229_af1ab7c8",
+    "title": "习近平主席促进中外人民友好事业谱新篇",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/521151.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-29",
+    "fetchedAt": "2026-12-29T05:19:09.570Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
     "id": "news_20261228_afa06622",
     "title": "总书记的人民情怀 | “促进民营经济健康发展、高质量发展”",
     "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089795.htm",
@@ -642,66 +657,6 @@
     "legalPoint": "",
     "tags": [
       "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261221_f4885a21",
-    "title": "大国元首外交，跨山越海再谱新篇",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/520671.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-21",
-    "fetchedAt": "2026-12-21T03:11:51.249Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261221_1bb1cc4e",
-    "title": "《网络法治护航网络强国建设》专题",
-    "url": "https://www.cac.gov.cn//www.cac.gov.cn/gzzt/ztzl/zt/wlfz/A0920011114index_1.htm",
-    "source": "网信中国",
-    "sourceType": "html-list",
-    "category": "AI 与数据合规",
-    "date": "2026-12-21",
-    "fetchedAt": "2026-12-21T03:11:54.313Z",
-    "summary": "网信中国发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "网信中国"
-    ]
-  },
-  {
-    "id": "news_20261221_d14975ef",
-    "title": "部署明年“三农”工作，总书记强调持续筑牢基础",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_0f9ac614a92a4907b7d896d6e6913c4f.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-21",
-    "fetchedAt": "2026-12-21T03:11:56.171Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
-    ]
-  },
-  {
-    "id": "news_20261221_ea5d0a16",
-    "title": "| 2027年“三农”工作怎么干 中央农村工作会议划出重点",
-    "url": "https://www.miit.gov.cn/xwfb/szyw/art/2026/art_0ecda4537e6e400e84fbe2ca157f4cb3.html",
-    "source": "工信部",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-21",
-    "fetchedAt": "2026-12-21T03:11:57.090Z",
-    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "工信部"
     ]
   }
 ]
