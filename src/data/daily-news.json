@@ -1,5 +1,185 @@
 [
   {
+    "id": "news_20261231_6b9c6b12",
+    "title": "习近平致信祝贺中国国际电视台开播10周年",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/521601.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-31",
+    "fetchedAt": "2026-12-31T04:23:51.930Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261231_05f56f8f",
+    "title": "习近平致中国国际电视台开播10周年的贺信",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/521611.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-31",
+    "fetchedAt": "2026-12-31T04:23:52.942Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261231_fbaed732",
+    "title": "习近平听取李家超述职报告",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/520821.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-31",
+    "fetchedAt": "2026-12-31T04:23:53.341Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261231_33a6c89f",
+    "title": "习近平听取岑浩辉述职报告",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/520811.html",
+    "source": "最高人民法院",
+    "sourceType": "html-list",
+    "category": "司法动态",
+    "date": "2026-12-31",
+    "fetchedAt": "2026-12-31T04:23:53.733Z",
+    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "最高人民法院"
+    ]
+  },
+  {
+    "id": "news_20261231_9faad794",
+    "title": "知识产权强国建设纲要（2021－2035年）",
+    "url": "https://www.cnipa.gov.cn/col/col2741/index.html",
+    "source": "国家知识产权局",
+    "sourceType": "html-list",
+    "category": "知识产权",
+    "date": "2026-12-31",
+    "fetchedAt": "2026-12-31T04:23:55.081Z",
+    "summary": "国家知识产权局发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "国家知识产权局"
+    ]
+  },
+  {
+    "id": "news_20261231_0fb34903",
+    "title": "国家知识产权局、江苏省人民政府召开共建科技创新和产业创新深度融合知识产权强省推进大会",
+    "url": "https://www.cnipa.gov.cn/art/2026/12/31/art_51_209941.html",
+    "source": "国家知识产权局",
+    "sourceType": "html-list",
+    "category": "知识产权",
+    "date": "2026-12-31",
+    "fetchedAt": "2026-12-31T04:23:55.391Z",
+    "summary": "国家知识产权局发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "国家知识产权局"
+    ]
+  },
+  {
+    "id": "news_20261231_f45e5c81",
+    "title": "新年戏曲晚会在京举行 习近平等出席观看",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090071.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-31",
+    "fetchedAt": "2026-12-31T04:23:56.042Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261231_61cf67f4",
+    "title": "学习贯彻中央经济工作会议精神专栏",
+    "url": "https://www.gov.cn/zhuanti/2026zyjjgzhy/index.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-31",
+    "fetchedAt": "2026-12-31T04:23:56.347Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261231_edfdc3e9",
+    "title": "2027“@国务院 我为政府工作报告提建议”，请您来留言",
+    "url": "https://liuyan.www.gov.cn/2027wwzfgzbgtjy/index.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-31",
+    "fetchedAt": "2026-12-31T04:23:56.741Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261231_9fb3f514",
+    "title": "中俄两国元首互致新年贺电",
+    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090142.htm",
+    "source": "中国政府网",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-31",
+    "fetchedAt": "2026-12-31T04:23:57.052Z",
+    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "中国政府网"
+    ]
+  },
+  {
+    "id": "news_20261231_f3b054e6",
+    "title": "国家主席习近平将发表二〇二七年新年贺词",
+    "url": "http://www.miit.gov.cn/xwfb/szyw/art/2026/art_0e670c37887d487a8b933a72ca081995.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-31",
+    "fetchedAt": "2026-12-31T04:24:03.684Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
+    "id": "news_20261231_a3334cc3",
+    "title": "国家中小企业发展基金二期成立",
+    "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_67ac1a4ae18a4007855736c949f1b97b.html",
+    "source": "工信部",
+    "sourceType": "html-list",
+    "category": "政策法规",
+    "date": "2026-12-31",
+    "fetchedAt": "2026-12-31T04:24:04.912Z",
+    "summary": "工信部发布相关资讯，建议访问原文了解具体内容。",
+    "legalPoint": "",
+    "tags": [
+      "工信部"
+    ]
+  },
+  {
     "id": "news_20261230_99c0845e",
     "title": "国家主席习近平将发表二〇二七年新年贺词",
     "url": "https://www.court.gov.cn/zixun/xiangqing/521491.html",
@@ -518,51 +698,6 @@
     "category": "政策法规",
     "date": "2026-12-24",
     "fetchedAt": "2026-12-24T04:10:50.824Z",
-    "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "中国政府网"
-    ]
-  },
-  {
-    "id": "news_20261223_92ae9497",
-    "title": "从迈阿密之行看中国元首外交的格局与担当",
-    "url": "https://www.court.gov.cn/zixun/xiangqing/520691.html",
-    "source": "最高人民法院",
-    "sourceType": "html-list",
-    "category": "司法动态",
-    "date": "2026-12-23",
-    "fetchedAt": "2026-12-23T04:04:11.856Z",
-    "summary": "最高人民法院发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "最高人民法院"
-    ]
-  },
-  {
-    "id": "news_20261223_4cc80559",
-    "title": "《知识产权保护和运用“十五五”规划》",
-    "url": "https://www.cnipa.gov.cn/col/col3692/index.html",
-    "source": "国家知识产权局",
-    "sourceType": "html-list",
-    "category": "知识产权",
-    "date": "2026-12-23",
-    "fetchedAt": "2026-12-23T04:04:12.862Z",
-    "summary": "国家知识产权局发布相关资讯，建议访问原文了解具体内容。",
-    "legalPoint": "",
-    "tags": [
-      "国家知识产权局"
-    ]
-  },
-  {
-    "id": "news_20261223_e751b8e1",
-    "title": "中共中央政治局常务委员会召开会议 中共中央总书记习近平主持会议",
-    "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089495.htm",
-    "source": "中国政府网",
-    "sourceType": "html-list",
-    "category": "政策法规",
-    "date": "2026-12-23",
-    "fetchedAt": "2026-12-23T04:04:14.454Z",
     "summary": "中国政府网发布相关资讯，建议访问原文了解具体内容。",
     "legalPoint": "",
     "tags": [
